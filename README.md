@@ -1,4 +1,8 @@
-# LAP Technologies Operaciones
+<div align="center">
+ <img width="982" height="307" alt="marcas" src="https://github.com/user-attachments/assets/696e04de-6e22-449c-a442-9fa9d7fb7ee7" />
+</div>
+
+---
 
 Actualmente centramos nuestros esfuerzos en el ecosistema interno de **LAP Technologies**, optimizando flujos de trabajo y automatizando proceso apoyándonos en tecnologías modernas:
 
