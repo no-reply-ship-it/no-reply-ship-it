@@ -1,44 +1,30 @@
-# 👋 LAP Technologies
+# LAP Technologies Operaciones
 
-## Sobre nosotros
+Actualmente centramos nuestros esfuerzos en el ecosistema interno de **LAP Technologies**, optimizando flujos de trabajo y automatizando proceso apoyándonos en tecnologías modernas:
 
-Desarrollamos soluciones para monitoreo, validación y gestión de procesos operativos.
+<div align="center">
 
----
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
-## 🚀 Proyectos
+</div>
 
-### Service Status Dashboard
-Dashboard para monitorear el estado de plataformas y canales operativos.
+<div align="center">
 
-**Tecnología:** JavaScript
+![Vercel](https://img.shields.io/badge/Vercel-181717?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### LAP Validaciones Portal
-Portal para validaciones y gestión de información.
-
-**Tecnología:** TypeScript
-
-### Prueba
-Repositorio destinado a pruebas y experimentación.
-
----
-
-## 🛠 Tecnologías
-
-- JavaScript
-- TypeScript
-- Supabase
-- GitHub
-- HTML/CSS
+</div>
 
 ---
 
-## 📈 Actividad
+<div align="center">
 
-Actualmente trabajamos en herramientas internas para mejorar la operación, monitoreo y validación de procesos.
+**LAP Technologies** · Dirección de Operaciones<br/>
 
----
-
-### Contacto
-
-LAP Technologies
+</div>
